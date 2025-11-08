@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lagerverwaltung – Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Lagerverwaltung</h1>
+    <h2>Anmeldung</h2>
+    <form id="loginForm">
+      <label>Benutzername</label>
+      <input type="text" id="username" required>
+      <label>Passwort</label>
+      <input type="password" id="password" required>
+      <button type="submit">Einloggen</button>
+      <p id="loginError" class="error" style="display:none;">Login fehlgeschlagen. Bitte prüfen Sie Ihre Daten.</p>
+    </form>
+  </div>
+  <script src="js/login.js"></script>
+</body>
+</html>
